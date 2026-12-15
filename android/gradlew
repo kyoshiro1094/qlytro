@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# Lightweight fallback wrapper for CI images that already provide Gradle.
+# The standard Gradle wrapper JAR is not bundled in this scaffold.
+exec gradle "$@"
